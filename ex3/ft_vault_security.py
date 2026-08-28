@@ -15,7 +15,7 @@ def secure_archive(
             return (True, "Content successfully written to file")
         else:
             return (False, f"Unknown action: {action}")
-    except Exception as e:
+    except OSError as e:
         return (False, str(e))
 
 

@@ -43,12 +43,12 @@ def displayer_plus() -> None:
             new_file.close()
             sys.stdout.write(f"Saving data to '{new_name}'\n")
             sys.stdout.write(f"Data saved in file '{new_name}'.\n")
-        except Exception as e:
+        except OSError as e:
             sys.stderr.write(
                 f"[STDERR] Error opening file '{new_name}': {e}\n")
-            sys.stdout.write("Data not saved.\n")
+            sys.stderr.write("Data not saved.\n")
     else:
-        sys.stdout.write("\nNot saving data.\n")
+        sys.stderr.write("\nNot saving data.\n")
 
 
 if __name__ == "__main__":

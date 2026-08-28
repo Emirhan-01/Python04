@@ -17,7 +17,7 @@ def displayer() -> None:
         print(content)
         print("---")
         print(f"File '{sys.argv[1]}' closed.")
-    except Exception as e:
+    except OSError as e:
         print(f"Error opening file '{sys.argv[1]}': {e}")
 
 

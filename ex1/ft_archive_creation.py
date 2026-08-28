@@ -41,7 +41,7 @@ def displayer_plus() -> None:
             print("Not saving data.")
     except EOFError:
         print("\nNot saving data.")
-    except Exception as e:
+    except OSError as e:
         print(f"Error opening file '{argv[1]}': {e}")
 
 
