@@ -48,7 +48,7 @@ def displayer_plus() -> None:
                 f"[STDERR] Error opening file '{new_name}': {e}\n")
             sys.stdout.write("Data not saved.\n")
     else:
-        sys.stdout.write("Not saving data.\n")
+        sys.stdout.write("\nNot saving data.\n")
 
 
 if __name__ == "__main__":
